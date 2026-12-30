@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mahmoud 👋
 
-<!--
-**mahmoudmerhan41-lang/mahmoudmerhan41-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Agentic AI Engineer
 
-Here are some ideas to get you started:
+I build agentic AI systems, RAG chatbots, and workflow automations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+
+- [supportops-multi-agent](https://github.com/mahmoudmerhan41-lang/supportops-multi-agent) — Multi-agent support operations system
+- [rag-chatbot](https://github.com/mahmoudmerhan41-lang/rag-chatbot) — Retrieval-augmented generation chatbot
+- [ai-agent](https://github.com/mahmoudmerhan41-lang/ai-agent) — AI agent implementation
+- [n8n-automation](https://github.com/mahmoudmerhan41-lang/n8n-automation) — n8n workflow automation
+
+### What I Work With
+
+- Agentic AI & multi-agent systems
+- RAG & LLM applications
+- Python
+- n8n automation
